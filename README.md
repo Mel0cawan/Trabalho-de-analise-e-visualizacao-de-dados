@@ -1,7 +1,19 @@
-# Trabalho-de-analise-e-visualizacao-de-dados
-Repositórios para o trabalho de analise e visualização de dados da faculdade Nova Roma!
+# Como o uso da internet varia entre grupos de usuários?
 
-# Levantamento de Necessidades
+Projeto de Análise e Visualização de Dados da Faculdade Nova Roma. A proposta é comparar o acesso à internet por faixa etária, região, classe social e dispositivo a partir de dados do Cetic.br.
+
+Este repositório documenta os requisitos e a modelagem do painel proposto em Pentaho. O material disponível aqui é a especificação, com o dicionário e o esquema dos dados.
+
+## Como ler o projeto
+
+| Pergunta | Seção |
+| --- | --- |
+| Quais recortes e filtros o painel deve oferecer? | [Requisitos funcionais](#requisitos-funcionais) |
+| Como interpretar os campos? | [Dicionário de dados](#dicionário-de-dados) |
+| Como as dimensões se relacionam com os fatos? | [Modelo estrela](#modelo-estrela) |
+
+**Exemplo de análise.** Escolha uma faixa etária e compare o acesso pelo celular em duas regiões. Antes de interpretar uma diferença percentual, verifique se as duas medidas têm o mesmo período de referência e usam populações comparáveis.
+
 ## Introdução
 - Este documento tem como objetivo levantar e organizar as principais necessidades para o desenvolvimento de um dashboard focado na análise de dados sobre o uso da internet por diferentes perfis de usuários. A análise será baseada em características como idade, dispositivos utilizados, sexo, faixa etária, classe social, área geográfica e região. O projeto é parte da disciplina de Análise e Visualização de Dados, na Faculdade Nova Roma, e está sendo implementado com o uso da ferramenta Pentaho.
 
@@ -27,7 +39,7 @@ Identificar tendências no acesso à internet por crianças e jovens.
 - Os dados vêm do Cetic.br, fonte de referência no Brasil para coleta de informações sobre o uso da internet. Estes dados são cruciais para a construção das análises do projeto.
 
 ## Metodologia e Ferramentas
-- ## Modelo Estrela e Dicionário de Dados
+- ### Modelo estrela e Dicionário de Dados
 - Para organizar os dados, foi implementado um modelo estrela, que permite a visualização eficiente das informações em torno de uma tabela fato (o uso da internet) e tabelas dimensões (idade, dispositivos, sexo, etc.). Um dicionário de dados foi criado para definir os termos e a estrutura de cada dado utilizado no projeto, garantindo consistência na modelagem.
 
 - ## Ferramenta Pentaho
@@ -49,10 +61,10 @@ Identificar tendências no acesso à internet por crianças e jovens.
 ## Conclusão
 - O levantamento de necessidades define os principais objetivos e requisitos para a criação de um dashboard que facilite a análise do uso da internet entre diferentes grupos de usuários. A utilização do Pentaho, o esquema estrela e o dicionário de dados garantem que o projeto será eficiente e bem-estruturado, contribuindo para insights sobre o acesso de crianças e jovens à internet.
 
-# Dicionario de Dados
+## Dicionário de dados
 
 ![Dicionário de Dados_page-0001](https://github.com/user-attachments/assets/71fc9d6b-014d-47c8-8587-780b64f22313)
 
-# Modelo Estrela
+## Modelo estrela
 
 ![Dicionário de Dados_page-0002](https://github.com/user-attachments/assets/38b70e40-bb9f-494a-b97c-32864582e8b8)
